@@ -1,0 +1,26 @@
+# Local input data
+data/
+*.dat
+*.hea
+*.mat
+*.xlsx
+~$*
+!reference_results/**/*.xlsx
+
+# Generated outputs
+outputs/
+figures/generated/
+reference_outputs/
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out
+*.toc
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
